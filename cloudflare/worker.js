@@ -5,7 +5,7 @@
 const encoder = new TextEncoder();
 const DAILY_LIMIT_DEFAULT = 2;
 const TOKEN_DAYS = 7;
-const PASSWORD_ITERATIONS = 180000;
+const PASSWORD_ITERATIONS = 100000;
 
 function corsHeaders(request, env) {
   const origin = request.headers.get("Origin") || "*";
